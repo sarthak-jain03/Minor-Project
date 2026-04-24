@@ -1,0 +1,16 @@
+{
+  "scenario": "Central Block Loss (100x100)",
+  "loss_pct": "~4%",
+  "psnr": 23.99,
+  "ssim": 0.9704,
+  "lpips": -1.0,
+  "images": {
+    "original": "original.png",
+    "mask": "mask.png",
+    "corrupted": "corrupted.png",
+    "reconstructed": "reconstructed.png",
+    "full_figure": "full_figure.png"
+  },
+  "source": "Google Colab GPU (T4) - MAT model with iopaint",
+  "model": "MAT (Places_512_FullData_G.pth)"
+}
